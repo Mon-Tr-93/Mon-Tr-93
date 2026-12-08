@@ -18,7 +18,7 @@ Host a website from your **Android phone or Windows PC** and share it on a free,
 ### [Maroon Café](https://github.com/Mon-Tr-93/Maroon_cafe) — online coffee shop
 Arabic (RTL), mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
 
-➡️ [Live site](https://mon-tr-93.github.io/Maroon_cafe/)
+➡️ [Live site](https://maroon-cafe.mobserve-api.workers.dev/)
 
 ## 🛠️ Tools I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
