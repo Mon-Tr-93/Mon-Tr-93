@@ -15,10 +15,10 @@ Host a website from your **Android phone or Windows PC** and share it on a free,
 
 ➡️ [Showcase & download](https://github.com/Mon-Tr-93/MobServe-Showcase) · [mobserver.dev](https://www.mobserver.dev)
 
-### [Maroon Café](https://maroon-cafe.mobserve-api.workers.dev/) — online coffee shop
+### [Maroon Café](https://maroon-cafe.mobserver.dev/) — online coffee shop
 Arabic (RTL), mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
 
-➡️ [Live site](https://maroon-cafe.mobserve-api.workers.dev/)
+➡️ [Live site](https://maroon-cafe.mobserver.dev/)
 
 ## 🛠️ Tools I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
