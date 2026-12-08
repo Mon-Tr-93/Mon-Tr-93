@@ -20,6 +20,11 @@ Arabic (RTL), mobile-first menu website where customers pick drinks and send the
 
 ➡️ [Live site](https://maroon-cafe.mobserver.dev/)
 
+### [Mamlakat Al-Haiba](https://mamlakat-alhaiba.mobserver.dev/) — travel & tourism
+Arabic website for a travel agency, with tours, programs, hotels, flights and booking pages.
+
+➡️ [Live site](https://mamlakat-alhaiba.mobserver.dev/)
+
 ## 🛠️ Tools I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
