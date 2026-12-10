@@ -15,14 +15,14 @@ Host a website from your **Android phone or Windows PC** and share it on a free,
 
 ➡️ [Showcase & download](https://github.com/Mon-Tr-93/MobServe-Showcase) · [mobserver.dev](https://www.mobserver.dev)
 
-### [Dawai](https://dawai.mobserver.dev) — AI medication assistant
-Arabic (Iraqi dialect) app where you chat with an AI assistant that builds your medication schedule and reminds you of every dose.
+### [Dawai](https://github.com/Mon-Tr-93/Dawai-Showcase) — your AI medication assistant
+Chat in **Iraqi Arabic** with an AI assistant that builds your medication schedule and reminds you of every dose.
 - Flutter app for Android, plus a web version for iPhone
-- Reminder notifications with "taken" and "snooze" buttons, and optional alarms in the phone's Clock app
-- Reads prescription photos, checks drug interactions, tracks stock and adherence, exports a PDF summary for the doctor
-- Cloudflare Workers + D1 backend with daily limits and an admin page
+- Dose notifications with Taken / Snooze buttons, and optional alarms in the phone's Clock app
+- Reads prescription photos, checks drug interactions, tracks stock and adherence
+- Cloudflare Workers + D1 backend, PDF summary for the doctor
 
-➡️ [Live site & download](https://dawai.mobserver.dev)
+➡️ [Showcase & download](https://github.com/Mon-Tr-93/Dawai-Showcase) · [dawai.mobserver.dev](https://dawai.mobserver.dev)
 
 ### [Maroon Café](https://maroon-cafe.mobserver.dev/) — online coffee shop
 Arabic (RTL), mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
