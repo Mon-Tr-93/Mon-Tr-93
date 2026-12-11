@@ -2,7 +2,7 @@
 
 I build things for the web and for phones — from websites people order coffee from, to an app that turns your own device into a web server.
 
-🌐 **[mobserver.dev](https://www.mobserver.dev)**
+🌐 **All my projects: [montr.mobserver.dev](https://montr.mobserver.dev)** · [mobserver.dev](https://www.mobserver.dev)
 
 ## 🚀 Projects
 
@@ -29,10 +29,25 @@ Arabic (RTL), mobile-first menu website where customers pick drinks and send the
 
 ➡️ [Live site](https://maroon-cafe.mobserver.dev/)
 
-### [Mamlakat Al-Haiba](https://mamlakat-alhaiba.mobserver.dev/) — travel & tourism
+### [Mamlakat Al-Haiba](https://mamlakat.mobserver.dev/) — travel & tourism
 Arabic website for a travel agency, with tours, programs, hotels, flights and booking pages.
 
-➡️ [Live site](https://mamlakat-alhaiba.mobserver.dev/)
+➡️ [Live site](https://mamlakat.mobserver.dev/)
+
+### [SiteScope AI](https://sitescope.mobserver.dev/) — AI website audits
+Bilingual (Arabic / English) platform that audits websites with AI. My contribution to a university project.
+- React + TypeScript + Vite, Supabase auth
+
+➡️ [Live site](https://sitescope.mobserver.dev/)
+
+### [Smart Garden](https://smart-garden.mobserver.dev/) — smart garden management
+Project plan and documentation for a smart garden system with plant tracking, cameras and alerts.
+
+➡️ [Project plan](https://smart-garden.mobserver.dev/)
+
+### More
+- 🧑‍💻 [Portfolio](https://portfolio.mobserver.dev/) · [10 portfolio templates](https://portfolio.mobserver.dev/templates/)
+- 📚 [Exercises](https://exercises.mobserver.dev/): a database presentation and HTML product cards
 
 ## 🛠️ Tools I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -43,7 +58,8 @@ Arabic website for a travel agency, with tours, programs, hotels, flights and bo
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?logo=githubpages&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
 ## 🗣️ Languages
 Arabic · English
