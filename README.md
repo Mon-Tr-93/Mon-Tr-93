@@ -24,29 +24,30 @@ Chat in **Iraqi Arabic** with an AI assistant that builds your medication schedu
 
 ➡️ [Showcase & download](https://github.com/Mon-Tr-93/Dawai-Showcase) · [dawai.mobserver.dev](https://dawai.mobserver.dev)
 
-### [Maroon Café](https://maroon-cafe.mobserver.dev/) — online coffee shop
+### [Maroon Café](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase) — online coffee shop
 Arabic (RTL), mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
 
-➡️ [Live site](https://maroon-cafe.mobserver.dev/)
+➡️ [Showcase](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase) · [Live site](https://maroon-cafe.mobserver.dev/)
 
-### [Mamlakat Al-Haiba](https://mamlakat.mobserver.dev/) — travel & tourism
+### [Mamlakat Al-Haiba](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase) — travel & tourism
 Arabic website for a travel agency, with tours, programs, hotels, flights and booking pages.
 
-➡️ [Live site](https://mamlakat.mobserver.dev/)
+➡️ [Showcase](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase) · [Live site](https://mamlakat.mobserver.dev/)
 
-### [SiteScope AI](https://sitescope.mobserver.dev/) — AI website audits
+### [SiteScope AI](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase) — AI website audits
 Bilingual (Arabic / English) platform that audits websites with AI. My contribution to a university project.
 - React + TypeScript + Vite, Supabase auth
 
-➡️ [Live site](https://sitescope.mobserver.dev/)
+➡️ [Showcase](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase) · [Live site](https://sitescope.mobserver.dev/)
 
-### [Smart Garden](https://smart-garden.mobserver.dev/) — smart garden management
+### [Smart Garden](https://github.com/Mon-Tr-93/Smart-Garden-Showcase) — smart garden management
 Project plan and documentation for a smart garden system with plant tracking, cameras and alerts.
 
-➡️ [Project plan](https://smart-garden.mobserver.dev/)
+➡️ [Showcase](https://github.com/Mon-Tr-93/Smart-Garden-Showcase) · [Project plan](https://smart-garden.mobserver.dev/)
 
 ### More
-- 🧑‍💻 [Portfolio](https://portfolio.mobserver.dev/) · [10 portfolio templates](https://portfolio.mobserver.dev/templates/)
+- 🌸 [Luluah](https://github.com/Mon-Tr-93/Luluah-Showcase): a Telegram bot that reminds you of every medication dose, in Iraqi Arabic
+- 🧑‍💻 [Portfolio](https://github.com/Mon-Tr-93/Portfolio-Showcase) · [live](https://portfolio.mobserver.dev/) · [10 portfolio templates](https://portfolio.mobserver.dev/templates/)
 - 📚 [Exercises](https://exercises.mobserver.dev/): a database presentation and HTML product cards
 
 ## 🛠️ Tools I use
