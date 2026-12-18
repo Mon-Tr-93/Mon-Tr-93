@@ -47,8 +47,6 @@ A camera car and AI that find sick, thirsty and overgrown plants in a garden.
 
 ### More
 - [Luluah](https://github.com/Mon-Tr-93/Luluah-Showcase): a Telegram bot that reminds you of every medication dose, in Iraqi Arabic
-- [Portfolio](https://github.com/Mon-Tr-93/Portfolio-Showcase) · [live](https://portfolio.mobserver.dev/) · [10 portfolio templates](https://portfolio.mobserver.dev/templates/)
-- [Exercises](https://exercises.mobserver.dev/): a database presentation and HTML product cards
 
 ## Tools I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
