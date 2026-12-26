@@ -43,7 +43,30 @@ Bilingual (Arabic / English) platform that scores websites and explains how to f
 ### [Smart Garden](https://github.com/Mon-Tr-93/Smart-Garden-Showcase): garden monitoring
 A camera car and AI that find sick, thirsty and overgrown plants in a garden.
 
-[Showcase](https://github.com/Mon-Tr-93/Smart-Garden-Showcase) · [Project plan](https://smart-garden.mobserver.dev/)
+[Showcase](https://github.com/Mon-Tr-93/Smart-Garden-Showcase) · [Live site](https://gardenscout.mobserver.dev/)
+
+### [Grow Monitor](https://github.com/Mon-Tr-93/Grow-Monitor-Showcase): plant monitoring device
+A device with 10 sensors and a camera that measures soil, air, light and water, and sends the readings to a website.
+- Live readings, charts, alerts and an assistant that answers from your own data
+- Arduino, ESP32-CAM, Node.js and Cloudflare Workers, with an interactive 3D model of the device
+- The first prototype works; the enclosure is still a 3D design
+
+[Showcase](https://github.com/Mon-Tr-93/Grow-Monitor-Showcase) · [Live site](https://growmonitor.mobserver.dev/)
+
+### [Sight Scout](https://github.com/Mon-Tr-93/Sight-Scout-Showcase): smart glasses for blind and low-vision people
+Glasses designed to vibrate when an obstacle is close and describe what's ahead in **spoken Arabic**.
+- The phone app works today without the glasses, recognizes 80 kinds of objects and runs offline
+- ESP32-CAM, MediaPipe and Three.js
+- Prototype: the glasses firmware hasn't been tested on hardware yet
+
+[Showcase](https://github.com/Mon-Tr-93/Sight-Scout-Showcase) · [Live site](https://sightscout.mobserver.dev/)
+
+### [Coders lab](https://github.com/Mon-Tr-93/Coders-Lab-Showcase): find a verified developer
+An Iraqi platform that connects people who need software with verified developers. In development.
+- Clients post a request for free, without an account, and every request is reviewed before it's published
+- Arabic and English, built with Next.js, TypeScript and Supabase
+
+[Showcase](https://github.com/Mon-Tr-93/Coders-Lab-Showcase)
 
 ### More
 - [Luluah](https://github.com/Mon-Tr-93/Luluah-Showcase): a Telegram bot that reminds you of every medication dose, in Iraqi Arabic
