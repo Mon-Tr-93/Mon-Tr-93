@@ -24,22 +24,6 @@ Chat in **Iraqi Arabic** with an AI assistant that builds your medication schedu
 
 [Showcase & download](https://github.com/Mon-Tr-93/Dawai-Showcase) · [dawai.mobserver.dev](https://dawai.mobserver.dev)
 
-### [Maroon Café](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase): online coffee shop
-Arabic, mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
-
-[Showcase](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase) · [Live site](https://maroon-cafe.mobserver.dev/)
-
-### [Mamlakat Al-Haiba](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase): travel agency
-Arabic website for a travel agency, with tours, programs, hotels, flights and booking pages.
-
-[Showcase](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase) · [Live site](https://mamlakat.mobserver.dev/)
-
-### [SiteScope AI](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase): website audits
-Bilingual (Arabic / English) platform that scores websites and explains how to fix each issue. My part of a university project.
-- React + TypeScript + Vite, Supabase auth
-
-[Showcase](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase) · [Live site](https://sitescope.mobserver.dev/)
-
 ### [Smart Garden](https://github.com/Mon-Tr-93/Smart-Garden-Showcase): garden monitoring
 A camera car and AI that find sick, thirsty and overgrown plants in a garden.
 
@@ -53,6 +37,16 @@ A device with 10 sensors and a camera that measures soil, air, light and water, 
 
 [Showcase](https://github.com/Mon-Tr-93/Grow-Monitor-Showcase) · [Live site](https://growmonitor.mobserver.dev/)
 
+### [Maroon Café](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase): online coffee shop
+Arabic, mobile-first menu website where customers pick drinks and send their order on **WhatsApp** in one tap.
+
+[Showcase](https://github.com/Mon-Tr-93/Maroon-Cafe-Showcase) · [Live site](https://maroon-cafe.mobserver.dev/)
+
+### [Mamlakat Al-Haiba](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase): travel agency
+Arabic website for a travel agency, with tours, programs, hotels, flights and booking pages.
+
+[Showcase](https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase) · [Live site](https://mamlakat.mobserver.dev/)
+
 ### [Sight Scout](https://github.com/Mon-Tr-93/Sight-Scout-Showcase): smart glasses for blind and low-vision people
 Glasses designed to vibrate when an obstacle is close and describe what's ahead in **spoken Arabic**.
 - The phone app works today without the glasses, recognizes 80 kinds of objects and runs offline
@@ -60,6 +54,12 @@ Glasses designed to vibrate when an obstacle is close and describe what's ahead 
 - Prototype: the glasses firmware hasn't been tested on hardware yet
 
 [Showcase](https://github.com/Mon-Tr-93/Sight-Scout-Showcase) · [Live site](https://sightscout.mobserver.dev/)
+
+### [SiteScope AI](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase): website audits
+Bilingual (Arabic / English) platform that scores websites and explains how to fix each issue. My part of a university project.
+- React + TypeScript + Vite, Supabase auth
+
+[Showcase](https://github.com/Mon-Tr-93/SiteScope-AI-Showcase) · [Live site](https://sitescope.mobserver.dev/)
 
 ### [Coders lab](https://github.com/Mon-Tr-93/Coders-Lab-Showcase): find a verified developer
 An Iraqi platform that connects people who need software with verified developers. In development.
