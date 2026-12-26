@@ -18,7 +18,7 @@
 <p><a href="https://gardenscout.mobserver.dev">Open the site</a> · <a href="https://github.com/Mon-Tr-93/Smart-Garden-Showcase">Showcase on GitHub</a></p>
 </details>
 <details name="monitor">
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/growmonitor-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/growmonitor-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/growmonitor-row-dark.svg"><img src="assets/growmonitor-row-light.svg" align="top" alt="Grow Monitor, Prototype. Ten sensors and a camera that watch your plants" width="95%"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/growmonitor-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/growmonitor-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/growmonitor-row-dark.svg"><img src="assets/growmonitor-row-light.svg" align="top" alt="Grow Monitor, Field testing. Ten sensors and a camera that watch your plants" width="95%"></picture></summary>
 <p><a href="https://growmonitor.mobserver.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/growmonitor-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/growmonitor-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/growmonitor-dark.svg"><img src="assets/growmonitor-light.svg" align="top" alt="Open Grow Monitor" width="100%"></picture></a></p>
 <p><a href="https://growmonitor.mobserver.dev">Open the site</a> · <a href="https://github.com/Mon-Tr-93/Grow-Monitor-Showcase">Showcase on GitHub</a></p>
 </details>
@@ -33,7 +33,7 @@
 <p><a href="https://mamlakat.mobserver.dev">Open the site</a> · <a href="https://github.com/Mon-Tr-93/Mamlakat-Alhaiba-Showcase">Showcase on GitHub</a> · Built together with <a href="https://github.com/MustafaAli-it">Mustafa Ali</a></p>
 </details>
 <details name="monitor">
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sightscout-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/sightscout-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sightscout-row-dark.svg"><img src="assets/sightscout-row-light.svg" align="top" alt="Sight Scout, Prototype. Describes what is ahead for blind people, in Arabic" width="95%"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sightscout-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/sightscout-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sightscout-row-dark.svg"><img src="assets/sightscout-row-light.svg" align="top" alt="Sight Scout, Field testing. Describes what is ahead for blind people, in Arabic" width="95%"></picture></summary>
 <p><a href="https://sightscout.mobserver.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sightscout-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/sightscout-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sightscout-dark.svg"><img src="assets/sightscout-light.svg" align="top" alt="Open Sight Scout" width="100%"></picture></a></p>
 <p><a href="https://sightscout.mobserver.dev">Open the site</a> · <a href="https://github.com/Mon-Tr-93/Sight-Scout-Showcase">Showcase on GitHub</a></p>
 </details>
