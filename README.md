@@ -4,8 +4,8 @@
 
 <details name="monitor" open>
 <summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mobserve-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/mobserve-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mobserve-row-dark.svg"><img src="assets/mobserve-row-light.svg" align="top" alt="MobServe, Beta. Turns an Android phone or a Windows PC into a web server" width="95%"></picture></summary>
-<p><a href="https://www.mobserver.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mobserve-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/mobserve-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mobserve-dark.svg"><img src="assets/mobserve-light.svg" align="top" alt="Open MobServe" width="100%"></picture></a></p>
-<p><a href="https://www.mobserver.dev">Open the site</a> · <a href="https://github.com/Mon-Tr-93/MobServe-Showcase">Showcase on GitHub</a></p>
+<p><a href="https://mon-tr-93.github.io/mobserve-site/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mobserve-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/mobserve-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mobserve-dark.svg"><img src="assets/mobserve-light.svg" align="top" alt="Open MobServe" width="100%"></picture></a></p>
+<p><a href="https://mon-tr-93.github.io/mobserve-site/">Open the site</a> · <a href="https://github.com/Mon-Tr-93/MobServe-Showcase">Showcase on GitHub</a></p>
 </details>
 <details name="monitor">
 <summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dawai-row-dark-m.svg"><source media="(max-width: 600px)" srcset="assets/dawai-row-light-m.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/dawai-row-dark.svg"><img src="assets/dawai-row-light.svg" align="top" alt="Dawai, Live. Medication assistant that chats in Iraqi Arabic" width="95%"></picture></summary>
