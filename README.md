@@ -54,6 +54,8 @@ Cybersecurity student in Iraq. I build websites and apps, from a coffee shop's o
 
 **Portfolio:** [portfolio.mobserver.dev](https://portfolio.mobserver.dev)
 
+**Contact:** [montr.i.hadid.dev@gmail.com](mailto:montr.i.hadid.dev@gmail.com)
+
 **Also:** [Luluah](https://github.com/Mon-Tr-93/Luluah-Showcase), a Telegram bot that reminds you of every medication dose, in Iraqi Arabic
 
 **Tools:** JavaScript · TypeScript · React · Flutter · Node.js · Cloudflare
